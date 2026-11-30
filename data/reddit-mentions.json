@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T14:32:57Z",
+  "checkedAt": "2026-11-30T17:25:43Z",
   "mentions": [
     {
       "type": "post",
@@ -7,10 +7,10 @@
       "title": "Simpler way to use Vulkan in Rust",
       "author": "ioegjueivcoxwi",
       "subreddit": "vulkan",
-      "score": 3,
+      "score": 8,
       "upvoteRatio": 0,
-      "numComments": 1,
-      "sourceCommentCount": 1,
+      "numComments": 2,
+      "sourceCommentCount": 2,
       "createdAt": "2026-11-28T14:50:51.113Z",
       "url": "https://www.reddit.com/r/vulkan/comments/1y7ntkw/simpler_way_to_use_vulkan_in_rust/",
       "permalink": "https://www.reddit.com/r/vulkan/comments/1y7ntkw/simpler_way_to_use_vulkan_in_rust/",
@@ -27,7 +27,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:39.771Z",
+      "scrapedAt": "2026-11-30T17:25:10.774Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -58,7 +58,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:39.784Z",
+      "scrapedAt": "2026-11-30T17:25:10.775Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -89,7 +89,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:39.791Z",
+      "scrapedAt": "2026-11-30T17:25:10.776Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -120,7 +120,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:39.868Z",
+      "scrapedAt": "2026-11-30T17:25:10.776Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -151,7 +151,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:39.876Z",
+      "scrapedAt": "2026-11-30T17:25:10.776Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -182,7 +182,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:39.877Z",
+      "scrapedAt": "2026-11-30T17:25:10.777Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -213,7 +213,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:39.881Z",
+      "scrapedAt": "2026-11-30T17:25:10.777Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -244,7 +244,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:41.283Z",
+      "scrapedAt": "2026-11-30T17:25:12.975Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -275,7 +275,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:42.470Z",
+      "scrapedAt": "2026-11-30T17:25:14.374Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -306,7 +306,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:42.471Z",
+      "scrapedAt": "2026-11-30T17:25:14.374Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -337,7 +337,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:42.472Z",
+      "scrapedAt": "2026-11-30T17:25:14.374Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -368,7 +368,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:42.472Z",
+      "scrapedAt": "2026-11-30T17:25:14.374Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -399,7 +399,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:44.471Z",
+      "scrapedAt": "2026-11-30T17:25:15.677Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -430,7 +430,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:44.473Z",
+      "scrapedAt": "2026-11-30T17:25:15.677Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -461,7 +461,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:45.579Z",
+      "scrapedAt": "2026-11-30T17:25:17.076Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -492,7 +492,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:45.580Z",
+      "scrapedAt": "2026-11-30T17:25:17.076Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -523,7 +523,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:48.068Z",
+      "scrapedAt": "2026-11-30T17:25:20.775Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -554,7 +554,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-11-29T14:32:50.371Z",
+      "scrapedAt": "2026-11-30T17:25:22.791Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
