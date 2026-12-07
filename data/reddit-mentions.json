@@ -1,6 +1,37 @@
 {
-  "checkedAt": "2026-12-06T14:41:12Z",
+  "checkedAt": "2026-12-07T17:31:18Z",
   "mentions": [
+    {
+      "type": "post",
+      "id": "1yedttg",
+      "title": "Powered speakers for Audio-Technica AT-LP120XUSB — €100–200 budget, Germany",
+      "author": "_rstep",
+      "subreddit": "BudgetAudiophile",
+      "score": 2,
+      "upvoteRatio": 0,
+      "numComments": 1,
+      "sourceCommentCount": 1,
+      "createdAt": "2026-12-06T16:18:04.493Z",
+      "url": "https://www.reddit.com/r/BudgetAudiophile/comments/1yedttg/powered_speakers_for_audiotechnica_atlp120xusb/",
+      "permalink": "https://www.reddit.com/r/BudgetAudiophile/comments/1yedttg/powered_speakers_for_audiotechnica_atlp120xusb/",
+      "selfText": "Hi everyone,\n\nI’m looking for a pair of powered speakers for my Audio-Technica AT-LP120XUSB. My budget is €100–200 for the pair, and I’m based in Germany. I’m only considering new speakers; second-hand isn’t an option.\n\nI’d prefer a simple setup without a separate amplifier, using the turntable’s built-in phono preamp. Sound quality for listening to records is my priority; Bluetooth would be a bonus.\n\nSo far, I’ve been considering:\n\nEdifier R1280DBs\n\nEdifier R1700BTs\n\nVulkkano A4 ARC MKII\n\nM-Audio BX4BT\n\n...\n\nThere are quite a few similarly priced options, especially from Edifier, but also other brands, and I’m unsure which upgrades are actually worth paying for.\n\nWhich would you recommend within this budget? Has anyone compared these directly, or are there better alternatives available new in Germany?\n\nThanks!",
+      "link": "https://www.reddit.com/r/BudgetAudiophile/comments/1yedttg/powered_speakers_for_audiotechnica_atlp120xusb/",
+      "domain": "reddit.com",
+      "isVideo": false,
+      "isSelf": true,
+      "isNSFW": false,
+      "isSpoiler": false,
+      "isStickied": false,
+      "thumbnail": "",
+      "linkFlairText": "",
+      "totalAwards": 0,
+      "subredditSubscribers": null,
+      "imageUrls": [],
+      "scrapedAt": "2026-12-07T17:31:13.087Z",
+      "warnings": [
+        "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
+      ]
+    },
     {
       "type": "post",
       "id": "1ycuq60",
@@ -27,7 +58,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.381Z",
+      "scrapedAt": "2026-12-07T17:31:13.088Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -58,7 +89,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.382Z",
+      "scrapedAt": "2026-12-07T17:31:13.088Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -69,7 +100,7 @@
       "title": "Simpler way to use Vulkan in Rust",
       "author": "ioegjueivcoxwi",
       "subreddit": "vulkan",
-      "score": 13,
+      "score": 14,
       "upvoteRatio": 0,
       "numComments": 3,
       "sourceCommentCount": 3,
@@ -89,7 +120,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.382Z",
+      "scrapedAt": "2026-12-07T17:31:13.088Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -120,7 +151,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.382Z",
+      "scrapedAt": "2026-12-07T17:31:13.089Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -151,7 +182,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.383Z",
+      "scrapedAt": "2026-12-07T17:31:13.089Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -182,7 +213,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.383Z",
+      "scrapedAt": "2026-12-07T17:31:13.355Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -213,7 +244,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.624Z",
+      "scrapedAt": "2026-12-07T17:31:13.356Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -244,7 +275,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.625Z",
+      "scrapedAt": "2026-12-07T17:31:13.356Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -275,7 +306,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.625Z",
+      "scrapedAt": "2026-12-07T17:31:13.356Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -306,7 +337,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.626Z",
+      "scrapedAt": "2026-12-07T17:31:13.356Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -337,7 +368,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.901Z",
+      "scrapedAt": "2026-12-07T17:31:13.636Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -368,7 +399,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.901Z",
+      "scrapedAt": "2026-12-07T17:31:13.636Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -399,7 +430,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.901Z",
+      "scrapedAt": "2026-12-07T17:31:13.637Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -430,7 +461,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:07.901Z",
+      "scrapedAt": "2026-12-07T17:31:13.637Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -461,7 +492,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:08.177Z",
+      "scrapedAt": "2026-12-07T17:31:14.136Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -492,7 +523,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:08.433Z",
+      "scrapedAt": "2026-12-07T17:31:14.137Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -523,7 +554,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:08.433Z",
+      "scrapedAt": "2026-12-07T17:31:14.137Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
@@ -554,38 +585,7 @@
       "totalAwards": 0,
       "subredditSubscribers": null,
       "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:08.434Z",
-      "warnings": [
-        "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
-      ]
-    },
-    {
-      "type": "post",
-      "id": "1w4iz0r",
-      "title": "RCA‑Speakers for Sony PS‑LX5BT Needed – Help",
-      "author": "x-D34thSt4lk3R-x",
-      "subreddit": "BudgetAudiophile",
-      "score": 1,
-      "upvoteRatio": 0,
-      "numComments": 2,
-      "sourceCommentCount": 2,
-      "createdAt": "2026-09-01T17:36:18.044Z",
-      "url": "https://www.reddit.com/r/BudgetAudiophile/comments/1w4iz0r/rcaspeakers_for_sony_pslx5bt_needed_help/",
-      "permalink": "https://www.reddit.com/r/BudgetAudiophile/comments/1w4iz0r/rcaspeakers_for_sony_pslx5bt_needed_help/",
-      "selfText": "Hello – I need help from experienced audiophile people :-)\n\nI have the Sony PS‑LX5BT turntable (which is sufficient for me to play my few new and old but beloved records). At the moment I only listen via Bluetooth. With BT headphones using aptX and loudly through my soundbar with the SBC codec.\n\nAllegedly Bluetooth reduces the audio quality, I now want to get external speakers to get better sound quality.\n\nI don’t really know much about this. I only know that the turntable has RCA (cinch) outputs.\n\nRegarding budget – I’m willing to spend up to 300 euros on external speakers.\n\nI currently have the following speakers shortlisted:\n\nYamaha HS4\n\nVulkano A5 (or A4) ARC MKII\n\nUltimea BS-3\n\nMaybe someone knows whether they are good and whether I can connect them directly to the turntable without additional equipment.\n\nI’m also open to other suggestions. I’m grateful for any help.",
-      "link": "https://www.reddit.com/r/BudgetAudiophile/comments/1w4iz0r/rcaspeakers_for_sony_pslx5bt_needed_help/",
-      "domain": "reddit.com",
-      "isVideo": false,
-      "isSelf": true,
-      "isNSFW": false,
-      "isSpoiler": false,
-      "isStickied": false,
-      "thumbnail": "",
-      "linkFlairText": "",
-      "totalAwards": 0,
-      "subredditSubscribers": null,
-      "imageUrls": [],
-      "scrapedAt": "2026-12-06T14:41:09.335Z",
+      "scrapedAt": "2026-12-07T17:31:14.141Z",
       "warnings": [
         "Some fields are limited because Reddit restricts automated access. Score/upvoteRatio are best-effort and may be 0 when Reddit does not expose vote data publicly. subredditSubscribers is null because Reddit post feeds do not expose community size."
       ]
